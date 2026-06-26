@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<titel>
+</title>
+<script language="javascript">
+function one()
+{
+a=new Date()
+h=a.getHours()
+m=a.getMinutes()
+s=a.getSeconds()
+document.getElementById("T").innerHTML=h+":"+m+":"+s
+}
+setInterval(one,1000)
+</script>
+</head>
+<body>
+<div id="T" style="border-style:groove;border-width:10px;border-color:orange;height:30px;width:200px;"></div>
+</body>
+</html>
