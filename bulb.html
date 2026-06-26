@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>bulb on 🟡</p>
+    <button onclick="d()">ON</button>
+    <button onclick="b()">OFF</button>  
+    <script>
+       a=document.querySelector("p")
+        function b()
+        {  
+            if (a.innerHTML=="bulb on 🟡"){
+            a.innerHTML="bulb off ⚫"}
+        }
+        function d()
+        {           
+            if (a.innerHTML=="bulb off ⚫"){
+            a.innerHTML="bulb on 🟡"}
+        }
+
+
+    </script>
+</body>
+</html>
